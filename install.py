@@ -8,11 +8,7 @@ from datetime import datetime, timezone
 
 START = '<!-- codex-personal-skills:start -->'
 END = '<!-- codex-personal-skills:end -->'
-NAMES = (
-    'comunicacao-clara', 'revisao-guiada-codigo', 'entender-alteracao',
-    'decisao-tecnica-acompanhada', 'investigacao-erros', 'aprender-com-projeto',
-    'ideia-em-tarefa', 'retomar-trabalho',
-)
+
 
 
 def main():
@@ -29,13 +25,21 @@ def main():
     if override.exists() and override.read_text(encoding='utf-8-sig').strip():
         raise SystemExit('AGENTS.override.md está ativo. Integre as regras nele antes de instalar.')
     instructions = (root / 'config' / 'AGENTS.md').read_text(encoding='utf-8-sig').strip()
+    names = sorted(p.name for p in (root / 'skills').iterdir()
+                   if p.is_dir() and (p / 'SKILL.md').is_file())
+    if not names:
+        raise SystemExit('Nenhuma skill encontrada em skills/.')
     sources = {}
-    for name in NAMES:
+    for name in names:
         source = root / 'skills' / name / 'SKILL.md'
         content = source.read_text(encoding='utf-8-sig')
-        if not content.startswith('---\n') or f'\nname: {name}\n' not in content:
+        if not content.startswith('---\n') or not any(
+                line.strip() in (f'name: {name}', f'name: "{name}"', f"name: '{name}'")
+                for line in content.split('---', 2)[1].splitlines()):
             raise SystemExit(f'Skill inválida: {source}')
-        sources[name] = source
+        for file in sorted(source.parent.rglob('*')):
+            if file.is_file():
+                sources[file.relative_to(root / 'skills')] = file
     previous = agents.read_text(encoding='utf-8-sig') if agents.exists() else ''
     if previous.count(START) != previous.count(END) or previous.count(START) > 1:
         raise SystemExit('Bloco de instruções incompleto ou duplicado; revise AGENTS.md.')
@@ -51,9 +55,10 @@ def main():
     else:
         updated = (previous.rstrip() + '\n\n' if previous.strip() else '') + block + '\n'
     # Back up only files that will change. Never remove unrelated skills.
-    changed = [(sources[n], skills_dir / n / 'SKILL.md') for n in NAMES
-               if not (skills_dir / n / 'SKILL.md').exists()
-               or sources[n].read_bytes() != (skills_dir / n / 'SKILL.md').read_bytes()]
+    changed = [(source, skills_dir / relative)
+               for relative, source in sources.items()
+               if not (skills_dir / relative).exists()
+               or source.read_bytes() != (skills_dir / relative).read_bytes()]
     agents_changed = previous != updated
     backups = [dst for _, dst in changed if dst.exists()]
     if agents_changed and agents.exists():
@@ -71,7 +76,7 @@ def main():
     if agents_changed:
         codex_dir.mkdir(parents=True, exist_ok=True)
         agents.write_text(updated, encoding='utf-8')
-    print(f'8 skills disponíveis em: {skills_dir}')
+    print(f'{len(names)} skills disponíveis em: {skills_dir}')
     print(f'Instruções gerais: {agents}')
     print('Abra uma nova conversa no Codex para carregar as instruções.')
 

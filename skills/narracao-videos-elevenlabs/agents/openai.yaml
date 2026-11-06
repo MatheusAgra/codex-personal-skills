@@ -1,0 +1,6 @@
+interface:
+  display_name: "Narração para vídeos"
+  short_description: "Jarnathan/v4 aprovado, ritmo ágil e sincronizado"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,21 @@
+{
+  "approval_date": "2026-11-03",
+  "approved": [
+    "mistura das referências 1 e 2",
+    "aparência do título da referência 2",
+    "proposta de animação por etapas"
+  ],
+  "original_generated_font_family": null,
+  "reproducible_font_candidate": "Libre Caslon Display Regular",
+  "candidate_status": "aproximação selecionada pelo assistente; família nominal ainda não aprovada pelo usuário",
+  "font_source": "https://github.com/google/fonts/tree/main/ofl/librecaslondisplay",
+  "sha256": {
+    "assets/amostra-fonte.png": "dff0a8dfce9efd6026cf95ea5e32b7e643382a5be7c3adcdcdb4fc8d5cea9d54",
+    "assets/fonts/LibreCaslonDisplay-Regular.ttf": "2340c497181e9446fcbb235e1c3780558dc62879ffe0ef47906d3f7f35cf5f35",
+    "assets/fonts/OFL.txt": "9cc8cef15f5e8bcbe99a13ee8d268f6f6f6a5811cd1ed05056ef4608c9b16fd1",
+    "assets/fonts/titulos.css": "0d24505785e3c9e41a84aeda0d484456a418fb151db7de377ebdf6d221c91c80",
+    "assets/referencia-01-diagrama.png": "27b0ad9c896a0753a658eaf892b46e30918ac6fef55d37499b25705b9dc24ad3",
+    "assets/referencia-02-editorial.png": "bb7c5401a130f3459915f117e6769ed4c229c51e36b6d2776eb59871714d8f70"
+  },
+  "prototype_30s_status": "Bem recebido como teste inicial; não é referência absoluta ou acabamento definitivo. Evolução conforme o assunto."
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sites autorais"
+  short_description: "Identidade, composição, movimento e temas expressivos"
+  default_prompt: "Use $sites-autorais para criar um site com identidade própria, composição marcante e interações coerentes com a minha proposta, aplicando o repertório estudado no larperCord."

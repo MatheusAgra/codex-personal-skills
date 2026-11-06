@@ -1,0 +1,6 @@
+interface:
+  display_name: "Animações de landing pages"
+  short_description: "Movimentos claros e atraentes para suas páginas"
+  default_prompt: "Use $lp-animacoes para trabalhar na próxima landing page conforme o escopo do pedido."
+policy:
+  allow_implicit_invocation: true

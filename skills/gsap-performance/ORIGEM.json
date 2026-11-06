@@ -1,0 +1,10 @@
+{
+  "repositorio": "https://github.com/greensock/gsap-skills",
+  "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "caminho": "skills/gsap-performance",
+  "consultado_em": "2026-11-04",
+  "licenca_das_instrucoes": "MIT",
+  "sha256_original": "cb5408d6fba707aabcbfe3320317a14c1f8fca6070074e5261047930f50d441e",
+  "alteracoes": [],
+  "limites": "Exemplos fora da pasta da skill não foram instalados. Consultar erratas em lp-animacoes."
+}

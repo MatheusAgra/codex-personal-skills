@@ -1,0 +1,5 @@
+interface:
+  display_name: "Animação 2D por código"
+  short_description: "Vídeos 2D com personagens articulados por código"
+policy:
+  allow_implicit_invocation: true

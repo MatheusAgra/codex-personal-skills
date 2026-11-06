@@ -1,0 +1,29 @@
+{
+  "format_requested_on": "2026-11-02",
+  "revised_on": "2026-11-02",
+  "text": "Inacreditável!",
+  "voice_name": "Jarnathan - warm, confident, versatile",
+  "voice_id": "c6SfcYrb2t09NHXiT80T",
+  "model_id": "eleven_v4",
+  "voice_settings": {
+    "stability": 0.3,
+    "similarity": 0.8
+  },
+  "prompt": "[surprised] Inacreditável!",
+  "asset": "../assets/inacreditavel-jarnathan-encerramento.wav",
+  "source": "Nova geração específica do encerramento, solicitada para substituir o recorte rejeitado.",
+  "previous_opening_excerpt_rejected": true,
+  "source_tempo_factor": 1.0,
+  "pitch_preserved": true,
+  "word_start_inside_asset_seconds": 0.06,
+  "word_end_inside_asset_seconds": 1.607,
+  "suggested_lead_seconds": 0.15,
+  "suggested_scene_duration_seconds": 2.0,
+  "generation_calls": 1,
+  "service_reported_character_cost": "10",
+  "sha256": "ab0d0f6a8b532461129ffbddec2bb019bff8f1890298b86447397274786b2cd5",
+  "sample_rate": 48000,
+  "channels": 1,
+  "duration_seconds": 1.607,
+  "approval_basis": "Perfil Jarnathan aprovado; nova fala gerada a pedido explícito. Avaliação auditiva da nova versão cabe ao usuário."
+}

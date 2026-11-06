@@ -1,0 +1,14 @@
+{
+  "nome": "negociacao-consultiva",
+  "categoria": "negociacao-adaptada",
+  "repositorio": "https://github.com/wondelai/skills",
+  "commit": "d8d5d75f83da9f16d8aad5bab5f5b341a4770a30",
+  "caminho": "negotiation",
+  "consultado_em": "2026-11-04",
+  "licenca_das_instrucoes": "MIT",
+  "sha256_original": "f96eccf150bacc02db45b06708cbaff2c0f2fd22540f9db93f4bf5fbce9e4b64",
+  "alteracoes": [
+    "Entrada adaptada em português para diagnóstico, limites e concessões caso a caso. Original e referências preservados."
+  ],
+  "limites": "Sem adoção de pontuação obrigatória, afirmações psicológicas universais ou percentuais automáticos."
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Venda de landing pages"
+  short_description: "Propostas e negociação adequadas a cada cliente"
+  default_prompt: "Use $lp-vendas para analisar este caso respeitando as decisões do usuário."
+policy:
+  allow_implicit_invocation: true

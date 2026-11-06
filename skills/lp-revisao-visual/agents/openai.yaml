@@ -1,0 +1,6 @@
+interface:
+  display_name: "Revisão visual contextual"
+  short_description: "Avaliar aparência genérica com evidências visuais"
+  default_prompt: "Use $lp-revisao-visual para analisar este caso respeitando as decisões do usuário."
+policy:
+  allow_implicit_invocation: true

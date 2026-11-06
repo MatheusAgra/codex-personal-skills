@@ -1,0 +1,43 @@
+{
+  "profile": "jarnathan-inacreditavel-aprovado",
+  "approved_on": "2026-11-02",
+  "scope": "Narrações do canal de histórias reais Inacreditável",
+  "language_intent": "pt-BR",
+  "language_code_in_request": null,
+  "mode": "text_to_speech",
+  "model_id": "eleven_v4",
+  "voice_id": "c6SfcYrb2t09NHXiT80T",
+  "voice_name": "Jarnathan - warm, confident, versatile",
+  "voice_settings": {
+    "stability": 0.3,
+    "similarity": 0.8
+  },
+  "numeric_style_supported": false,
+  "numeric_speed_supported": false,
+  "delivery_tags": [
+    "curious",
+    "fast paced",
+    "surprised"
+  ],
+  "requires_input_audio": false,
+  "direct_text_to_speech_model_approved": true,
+  "reference_generation_id": "AfaFq2T6QdnbFQIv8LEb",
+  "reference_history_item_id": "cdmWW1a23BgW2k7z54oM",
+  "reference_sample_duration_seconds": 6.16,
+  "reference_prompt": "[curious] [fast paced] Já pensou ficar preso num barco no fundo do mar por mais de dois dias e sair vivo? [surprised] [fast paced] Inacreditável!",
+  "reference_approval": "O usuário ouviu as duas amostras e escolheu explicitamente Jarnathan como voz ideal. A aprovação auditiva é do usuário.",
+  "previous_profile_reference": "perfil-adam-anterior.json",
+  "language_note": "pt-BR foi recusado pelo serviço no v4. A amostra aprovada omitiu language_code. Não presumir códigos aceitos a partir da descrição genérica do campo.",
+  "verified_production_method": {
+    "example": "Harrison Okene, revisão 2, 2026-11-02",
+    "native_last_word_seconds": 72.241,
+    "local_tempo_reference": 1.1,
+    "pitch_preserved": true,
+    "effective_video_duration_seconds": 66.33333333333333,
+    "timing_transform": "tempo_final = tempo_original / fator + silêncio_inicial; nesta revisão, fator 1.10 e silêncio 0.12 s",
+    "when_to_apply": "Somente se a leitura longa vier menos ágil que a referência aprovada e o usuário pedir mais velocidade; não acelerar por obrigação toda geração futura.",
+    "generation_endpoint": "/v1/text-to-dialogue/with-timestamps",
+    "extra_transcription_calls": 0,
+    "approval_scope": "A voz e o modelo foram aprovados na amostra; a montagem integral desta revisão aguarda avaliação do usuário."
+  }
+}

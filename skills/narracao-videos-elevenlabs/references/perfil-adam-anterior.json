@@ -1,0 +1,28 @@
+{
+  "profile": "adam-videos-aprovado",
+  "approved_on": "2026-11-02",
+  "language_intent": "pt-BR",
+  "mode": "speech_to_speech",
+  "model_id": "eleven_multilingual_sts_v2",
+  "voice_id": "bfGb7JTLUnZebZRiFYyq",
+  "voice_name": "Adam - Distinct, Deep and Engaging",
+  "voice_settings": {
+    "stability": 0.35,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 1.0
+  },
+  "requires_input_audio": true,
+  "direct_text_to_speech_model_approved": false,
+  "reference_history_item_id": "f3gElEwJoafi5v3MvR5s",
+  "observed_reference_settings": {
+    "stability": 0.35,
+    "similarity_boost": 0.81,
+    "style": 0.32,
+    "use_speaker_boost": true,
+    "speed": 1.0
+  },
+  "settings_precedence": "Usar 35/80/30 conforme pedido explícito; 35/81/32 são somente os valores observados no histórico.",
+  "reference_approval": "Último áudio aprovado pelo usuário; agente consultou os ajustes, sem afirmar escuta própria."
+}

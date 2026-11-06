@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recriar larperCord"
+  short_description: "Restaura o site original, com temas e interações"
+  default_prompt: "Use $larpercord-recreate para recriar fielmente o site larperCord com os arquivos e referências incluídos."

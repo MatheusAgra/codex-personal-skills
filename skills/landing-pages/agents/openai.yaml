@@ -1,0 +1,6 @@
+interface:
+  display_name: "Central de landing pages"
+  short_description: "Memória e continuidade dos próximos projetos"
+  default_prompt: "Use $landing-pages para trabalhar na próxima landing page conforme o escopo do pedido."
+policy:
+  allow_implicit_invocation: true

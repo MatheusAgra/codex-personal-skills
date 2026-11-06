@@ -1,0 +1,5 @@
+interface:
+  display_name: "Vídeos longos minimalistas"
+  short_description: "Diagramas claros, títulos de livro e movimento narrativo"
+  default_prompt: "Use $animacao-videos-longos-minimalistas para preparar uma cena no padrão visual e de movimento aprovado."
+

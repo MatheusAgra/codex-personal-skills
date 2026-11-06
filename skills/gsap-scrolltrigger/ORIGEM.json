@@ -1,0 +1,10 @@
+{
+  "repositorio": "https://github.com/greensock/gsap-skills",
+  "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "caminho": "skills/gsap-scrolltrigger",
+  "consultado_em": "2026-11-04",
+  "licenca_das_instrucoes": "MIT",
+  "sha256_original": "9351b6666a4749c0740406ea363aaccb99a087ff45cc5e8b99a0f367facf3ef4",
+  "alteracoes": [],
+  "limites": "Exemplos fora da pasta da skill não foram instalados. Consultar erratas em lp-animacoes."
+}

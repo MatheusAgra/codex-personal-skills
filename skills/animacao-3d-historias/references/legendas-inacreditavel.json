@@ -1,0 +1,46 @@
+{
+  "reference_url": "https://www.instagram.com/reel/DfFrhY4yOAN/",
+  "inspected_on": "2026-11-02",
+  "observed_style": {
+    "short_phrases": true,
+    "weight": "muito grossa",
+    "main_color": "white",
+    "rounded_dark_box": true,
+    "box_width": "fit text",
+    "position": "região inferior, cerca de 75% da altura"
+  },
+  "reference_font_identity": "não identificada",
+  "implementation_font": "Segoe UI Black",
+  "status": "aproximação visual da referência solicitada; fonte exata não aprovada separadamente",
+  "suggested_output_1080x1920": {
+    "font_size": 64,
+    "words_per_group": [
+      2,
+      4
+    ],
+    "box_radius": 24,
+    "text_white": [
+      250,
+      250,
+      247
+    ],
+    "unspoken_gray": [
+      155,
+      158,
+      161
+    ],
+    "center_y": 1460
+  },
+  "no_onscreen_disclaimer": true,
+  "preserve_word_sync": true,
+  "implementation_verified": {
+    "font_selected_by_renderer": "SegoeUIBlack",
+    "short_groups": 73,
+    "font_size": 64,
+    "center_y": 1460,
+    "rounding_radius": 24,
+    "onscreen_disclaimer": false,
+    "visual_reference_only": true,
+    "exact_reference_font_still_unconfirmed": true
+  }
+}

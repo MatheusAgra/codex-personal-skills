@@ -1,0 +1,7 @@
+interface:
+  display_name: "Frontend Visual Design"
+  short_description: "Evita frontend visual generico"
+  default_prompt: "Use $frontend-visual-design to define a distinctive, polished visual direction for this frontend."
+
+policy:
+  allow_implicit_invocation: false
